@@ -1,0 +1,7 @@
+2025-11-07 21:56:53,824  root       get_pty         DEBUG    Pty name: /dev/pts/4
+2025-11-07 21:56:53,824  root       run             INFO     
+
+ELM327 OBD-II adapter emulator v3.0.4 started on pseudo-tty port "/dev/pts/4".
+
+2025-11-07 22:06:35,988  root       terminate       DEBUG    Start termination procedure.
+2025-11-07 22:06:37,089  root       terminate       DEBUG    Terminated.
